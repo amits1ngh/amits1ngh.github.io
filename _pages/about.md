@@ -30,6 +30,29 @@ Currently, my research interests include:
 
 <div class="updates-scroll" role="region" aria-labelledby="updates" tabindex="0" markdown="1">
 
+### Research visit to the University of Queensland
+**October 2026 · Brisbane, Australia**
+
+I spent October as a visiting researcher at the University of Queensland, hosted by [Prof. Tim Miller](https://uqtmiller.github.io){:target="_blank" rel="noopener noreferrer"} in the [Augmented Socio-Cognitive Intelligence (ASCI) lab](https://uqasci.github.io/){:target="_blank" rel="noopener noreferrer"}. Building on the work on contrastive explanations and social explainable AI, I explored how scaffolding and the interactional stages of human–human explanation can inform human–AI collaboration. A key learning was how AI can support explainee's learning and sensemaking as the interaction develops. Thank you to Tim and the ASCI lab for hosting me!😀
+
+<details class="news-photos" markdown="0">
+  <summary>Photos from the visit</summary>
+  <div class="news-gallery">
+    <figure>
+      <a href="{{ '/images/uq-visit-2026/st-lucia-campus.jpg' | relative_url }}">
+        <img src="{{ '/images/uq-visit-2026/st-lucia-campus.jpg' | relative_url }}" alt="At the University of Queensland sign at the St Lucia campus" width="900" height="1200" loading="lazy" decoding="async">
+      </a>
+      <figcaption>UQ's St Lucia campus.</figcaption>
+    </figure>
+    <figure>
+      <a href="{{ '/images/uq-visit-2026/jacarandas.jpg' | relative_url }}">
+        <img src="{{ '/images/uq-visit-2026/jacarandas.jpg' | relative_url }}" alt="Purple jacaranda blossoms and fallen petals covering a grassy park during the Queensland visit" width="900" height="1200" loading="lazy" decoding="async">
+      </a>
+      <figcaption>Jacarandas in bloom during the visit.</figcaption>
+    </figure>
+  </div>
+</details>
+
 ### Presented our work at IEEE ICDL Conference, Kyoto, Japan  *Title : A Divergence Model of Scaffolding in Dialogue via Negation*. [Read more](https://lnkd.in/p/gJwFCYBH){:target="_blank" rel="noopener noreferrer"}
 
 ### Call for papers: 4th TRR 318 Conference
