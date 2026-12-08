@@ -26,14 +26,16 @@ Currently, my research interests include:
 - **Human–Robot Interaction:** I am also interested in understanding real-time [language–vision correspondence](https://doi.org/10.1145/3686215.3689202){:target="_blank" rel="noopener noreferrer"} in human–robot explanatory setups and how it can inform XAI research. To this end, I am currently working to bring established methods from cognitive science, such as the visual-world paradigm, into [HRI research](https://rdcu.be/fBGkH){:target="_blank" rel="noopener noreferrer"}.
 
 
-## Updates
+## Key Events
 
-<div class="updates-scroll" role="region" aria-labelledby="updates" tabindex="0" markdown="1">
+<p class="updates-scroll-hint" id="key-events-scroll-hint">Scroll for more events <span aria-hidden="true">↓</span></p>
+
+<div class="updates-scroll" role="region" aria-labelledby="key-events" aria-describedby="key-events-scroll-hint" tabindex="0" markdown="1">
 
 ### Research visit to the University of Queensland
-**October 2026 · Brisbane, Australia**
+<p class="event-date"><time datetime="2026-10">October 2026</time> · Brisbane, Australia</p>
 
-I spent October as a visiting researcher at the University of Queensland, hosted by [Prof. Tim Miller](https://uqtmiller.github.io){:target="_blank" rel="noopener noreferrer"} in the [Augmented Socio-Cognitive Intelligence (ASCI) lab](https://uqasci.github.io/){:target="_blank" rel="noopener noreferrer"}. Building on the work on contrastive explanations and social explainable AI, I explored how scaffolding and the interactional stages of human–human explanation can inform human–AI collaboration. A key learning was how AI can support explainee's learning and sensemaking as the interaction develops. Thank you to Tim and the ASCI lab for hosting me!😀
+I spent October as a visiting researcher at the University of Queensland, hosted by [Prof. Tim Miller](https://uqtmiller.github.io){:target="_blank" rel="noopener noreferrer"} in the [Augmented Socio-Cognitive Intelligence (ASCI) lab](https://uqasci.github.io/){:target="_blank" rel="noopener noreferrer"}. Building on the work on contrastive explanations and social explainable AI, I explored how scaffolding and the interactional stages of human–human explanation can inform human–AI collaboration. A key question was how AI can support explainee's learning and sensemaking as the interaction develops. Thank you to Tim and the ASCI lab for hosting me!😀
 
 <details class="news-photos" markdown="0">
   <summary>Photos from the visit</summary>
@@ -54,29 +56,47 @@ I spent October as a visiting researcher at the University of Queensland, hosted
 </details>
 
 ### Presented our work at IEEE ICDL Conference, Kyoto, Japan  *Title : A Divergence Model of Scaffolding in Dialogue via Negation*. [Read more](https://lnkd.in/p/gJwFCYBH){:target="_blank" rel="noopener noreferrer"}
+<p class="event-date"><time datetime="2026-09">September 2026</time></p>
 
 ### Call for papers: 4th TRR 318 Conference
-*Scaffolding Social XAI*, Paderborn. **Submission deadline: 1 November.** [Submission details](https://trr318.uni-paderborn.de/en/news-item/call-for-abstracts-submit-your-contribution-to-the-4th-trr-318-conference-now){:target="_blank" rel="noopener noreferrer"}
+<p class="event-date"><time datetime="2026-05">May 2026</time> · Call announced</p>
+
+*Scaffolding Social XAI*, Paderborn. **Conference: March 2027. Submission deadline: 1 November 2026.** [Submission details](https://trr318.uni-paderborn.de/en/news-item/call-for-abstracts-submit-your-contribution-to-the-4th-trr-318-conference-now){:target="_blank" rel="noopener noreferrer"}
 
 ### 🎉 Paper accepted for publication in the *Journal of Psycholinguistic Research*
+<p class="event-date"><time datetime="2026-07">July 2026</time></p>
+
 Our paper *A Methodological Framework for Studying Online Language–Vision Interplay in Human–Robot Interaction* has been accepted for publication in the *Journal of Psycholinguistic Research, Springer Nature*. [https://rdcu.be/fBGkH](https://rdcu.be/fBGkH){:target="_blank" rel="noopener noreferrer"}
 
 ### 🎉 PhD successfully defended 🎓
+<p class="event-date"><time datetime="2026-06">June 2026</time></p>
+
 I successfully defended my doctoral dissertation, *From Negation to Contrast and Context: A Framework for Contrastive Guidance of Actions in Interaction*. [Link](https://kw.uni-paderborn.de/en/institut-fuer-germanistik-und-vergleichende-literaturwissenschaft/germanistische-und-allgemeine-sprachwissenschaft/rohlfing/nachricht/erfolgreiche-verteidigung-der-dissertation-2){:target="_blank" rel="noopener noreferrer"}
 
 ### 🎉 Paper accepted for presentation at *IEEE ICDL 2026*
+<p class="event-date"><time datetime="2026-06">June 2026</time> · Acceptance announcement</p>
+
+<!-- Announcement date: first added in commit 0ae7dbd on 2 June 2026; the acceptance date itself is unverified. -->
 Our paper *A Divergence Model of Scaffolding in Dialogue via Negation* has been accepted for presentation at the IEEE International Conference on Development and Learning (ICDL 2026). [Preprint](/assets/Singh_etal_ICDL2026.pdf){:target="_blank" rel="noopener noreferrer"}
 
 ### 🎉 Paper accepted for publication in *Acta Psychologica*
+<p class="event-date"><time datetime="2026-04">April 2026</time></p>
+
 A recent paper analysing eye-tracking data from a preferential-looking paradigm has been accepted for publication in *Acta Psychologica*. [Link](https://www.sciencedirect.com/science/article/pii/S000169182600778X){:target="_blank" rel="noopener noreferrer"}
 
 ### The open-access book on Social Explainable AI (sXAI) is now out. [Read](https://link.springer.com/book/10.1007/978-981-96-5290-7){:target="_blank" rel="noopener noreferrer"}
+<p class="event-date"><time datetime="2026-03">March 2026</time></p>
+
 I contributed a chapter on Explanation Goals. [Link](https://doi.org/10.1007/978-981-96-5290-7_6){:target="_blank" rel="noopener noreferrer"}
 
 ### TeaP 2026, Tübingen
+<p class="event-date"><time datetime="2026-03">March 2026</time></p>
+
 I recently presented my work at TeaP 2026 in Tübingen. [Read the abstract](https://coms.events/teap26/data/abstracts/en/abstract_0089_0594_0255.html){:target="_blank" rel="noopener noreferrer"}
 
 ### IEEE ICDL 2025, Prague
+<p class="event-date"><time datetime="2025-09">September 2025</time></p>
+
 At IEEE ICDL 2025 in Prague, I gave a talk on language-vision interaction in human-robot interaction. [Watch the talk on YouTube](https://www.youtube.com/watch?v=h2ZzJB7nyt0){:target="_blank" rel="noopener noreferrer"}
 
 </div>

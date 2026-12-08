@@ -16,7 +16,7 @@ body {
   padding: $masthead-height 0 0;
   padding-bottom: 9em;
   font-family: $global-font-family;
-  line-height: 1.5;
+  line-height: 1.6;
 
   &.overflow--hidden {
     /* when primary navigation is visible, the content in the background won't scroll */
@@ -37,7 +37,7 @@ h1 {
 }
 
 h2 {
-  font-size: $type-size-4;
+  font-size: var(--global-section-heading-size);
 }
 
 h3 {
@@ -250,7 +250,7 @@ figcaption {
   margin-bottom: 0.5em;
   color: var(--global-fig-caption-color);
   font-family: $caption-font-family;
-  font-size: $type-size-6;
+  font-size: var(--global-secondary-text-size);
 
   a {
     color: inherit;
