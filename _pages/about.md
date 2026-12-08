@@ -55,13 +55,14 @@ I spent October as a visiting researcher at the University of Queensland, hosted
   </div>
 </details>
 
+### Organizing committee: 4th TRR 318 Conference
+<p class="event-date"><time datetime="2027-03">March 2027</time> · Paderborn, Germany</p>
+
+I am a member of the **organizing committee** for the 4th TRR 318 Conference, *Scaffolding Social XAI*, at Paderborn University. The conference brings together researchers to explore the social and communicative processes that support explainability. [Conference information](https://trr318.uni-paderborn.de/en/news-item/call-for-abstracts-submit-your-contribution-to-the-4th-trr-318-conference-now){:target="_blank" rel="noopener noreferrer"}
+
 ### Presented our work at IEEE ICDL Conference, Kyoto, Japan  *Title : A Divergence Model of Scaffolding in Dialogue via Negation*. [Read more](https://lnkd.in/p/gJwFCYBH){:target="_blank" rel="noopener noreferrer"}
 <p class="event-date"><time datetime="2026-09">September 2026</time></p>
 
-### Call for papers: 4th TRR 318 Conference
-<p class="event-date"><time datetime="2026-05">May 2026</time> · Call announced</p>
-
-*Scaffolding Social XAI*, Paderborn. **Conference: March 2027. Submission deadline: 1 November 2026.** [Submission details](https://trr318.uni-paderborn.de/en/news-item/call-for-abstracts-submit-your-contribution-to-the-4th-trr-318-conference-now){:target="_blank" rel="noopener noreferrer"}
 
 ### 🎉 Paper accepted for publication in the *Journal of Psycholinguistic Research*
 <p class="event-date"><time datetime="2026-07">July 2026</time></p>
