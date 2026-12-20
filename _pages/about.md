@@ -30,7 +30,7 @@ Currently, my research work revolves around:
 
 ## Key Events
 
-<p class="updates-scroll-hint" id="key-events-scroll-hint">Scroll for more events <span aria-hidden="true">↓</span></p>
+<p class="updates-scroll-hint" id="key-events-scroll-hint"><span aria-hidden="true">↓</span></p>
 
 <div class="updates-scroll" role="region" aria-labelledby="key-events" aria-describedby="key-events-scroll-hint" tabindex="0" markdown="1">
 
