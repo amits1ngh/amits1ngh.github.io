@@ -33,7 +33,7 @@ de_url: /de/publications/
 
 <ul class="publication-list">
   <li>
-    <div class="publication-text"><strong>Singh, A.</strong>, Görmez, S., Wrede, B. &amp; Rohlfing, Katharina J. (in press). A Divergence Model of Scaffolding in Dialogue via Negation. <em>Proceedings of the 2026 IEEE International Conference on Development and Learning (ICDL)</em>, Kyoto, Japan, 15.–18. September 2026. <a href="/assets/Singh_etal_ICDL2026.pdf" target="_blank" rel="noopener noreferrer">Preprint</a></div>
+    <div class="publication-text"><strong>Singh, A.</strong>, Görmez, S., Wrede, B. &amp; Rohlfing, Katharina J. (2026). A Divergence Model of Scaffolding in Dialogue via Negation. <em>Proceedings of the 2026 IEEE International Conference on Development and Learning (ICDL)</em>, Kyoto, Japan, 15.–18. September 2026. <a href="https://ieeexplore.ieee.org/abstract/document/11816831" target="_blank" rel="noopener noreferrer">Preprint</a></div>
     {% include publication-figures.html href="/assets/Singh_etal_ICDL2026.pdf" figures="icdl-2026-page1.jpg" alt="Open ICDL 2026 paper" %}
   </li>
   <li>
